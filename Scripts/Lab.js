@@ -11,7 +11,6 @@ let mainEl = document.querySelector("main"); // consistent naming
 
 mainEl.style.backgroundColor = `var(--main-bg)`;
 
-mainEl.innerHTML = `<h1>DOM Manipulation</h1>`;
 let title = document.createElement('h1');
 title.textContent = `DOM Manipulation`;
 mainEl.appendChild(title);
