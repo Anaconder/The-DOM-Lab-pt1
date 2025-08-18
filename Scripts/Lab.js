@@ -7,19 +7,19 @@ var menuLinks = [
 ]
 
 // Part 1
-let mainEL = document.querySelector("main");
+let mainEl = document.querySelector("main"); // consistent naming
 
 mainEl.style.backgroundColor = `var(--main-bg)`;
 
 mainEl.innerHTML = `<h1>DOM Manipulation</h1>`;
 let title = document.createElement('h1');
 title.textContent = `DOM Manipulation`;
-mainEL.appendChild(title);
+mainEl.appendChild(title);
 
 mainEl.classList.add("flex-ctr");
 
 // Part 2
-let topMenuEl= document.getElementById("top_menu");
+let topMenuEl = document.getElementById("top-menu"); // match HTML
 
 topMenuEl.style.height = `100%`;
 
@@ -28,9 +28,8 @@ topMenuEl.classList.add("flex-around");
 
 // Part 3
 for (let menu of menuLinks) {
-  let anchor = Document.createElement('a');
-  anchor.setAttribute("href", link.href);
-  anchor.textContent = link.text;
+  let anchor = document.createElement('a'); // lowercase "document"
+  anchor.setAttribute("href", menu.href);   // use menu, not link
+  anchor.textContent = menu.text;
   topMenuEl.appendChild(anchor);
-  return menu;
 }
